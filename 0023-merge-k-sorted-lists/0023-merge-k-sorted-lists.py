@@ -7,19 +7,34 @@ import heapq
 class Solution:
     def mergeKLists(self, lists: list[ListNode | None]) -> ListNode | None:
         
-        heap = []
+        if not lists:
+            return None
+        step = 1
 
-        for i, node in enumerate(lists):
-            if node:
-                heapq.heappush(heap, (node.val, i, node))
-        
-        dummy = ListNode(0)
-        curr = dummy
-        while heap:
-            val, i, node = heapq.heappop(heap)
-            curr.next = node
+        while step < len(lists):
+            for i in range(0, len(lists) - step, step * 2):
+                lists[i] = self.merge(lists[i], lists[i + step])
+            step *= 2
+        return lists[0]
+
+    def merge(self, l1, l2):
+        a, b = l1, l2
+
+        result = ListNode(0)
+        curr = result
+        while a or b:
+            if a and b:
+                if a.val < b.val:
+                    curr.next = a
+                    a = a.next
+                else:
+                    curr.next = b
+                    b = b.next
+            elif a:
+                curr.next = a
+                a = a.next
+            elif b:
+                curr.next = b
+                b = b.next
             curr = curr.next
-            if node.next:
-                heapq.heappush(heap, (node.next.val, i, node.next))
-        
-        return dummy.next
+        return result.next
