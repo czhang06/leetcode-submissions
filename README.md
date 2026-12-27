@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/czhang06/leetcode-submissions/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/czhang06/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/czhang06/leetcode-submissions/tree/master/0417-pacific-atlantic-water-flow) |
+| [0498-diagonal-traverse](https://github.com/czhang06/leetcode-submissions/tree/master/0498-diagonal-traverse) |
 | [0621-task-scheduler](https://github.com/czhang06/leetcode-submissions/tree/master/0621-task-scheduler) |
 | [0695-max-area-of-island](https://github.com/czhang06/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/czhang06/leetcode-submissions/tree/master/0704-binary-search) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/czhang06/leetcode-submissions/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/czhang06/leetcode-submissions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/czhang06/leetcode-submissions/tree/master/0417-pacific-atlantic-water-flow) |
+| [0498-diagonal-traverse](https://github.com/czhang06/leetcode-submissions/tree/master/0498-diagonal-traverse) |
 | [0695-max-area-of-island](https://github.com/czhang06/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/czhang06/leetcode-submissions/tree/master/0994-rotting-oranges) |
 ## Union-Find
@@ -518,4 +520,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/czhang06/leetcode-submissions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/czhang06/leetcode-submissions/tree/master/0509-fibonacci-number) |
+## Simulation
+|  |
+| ------- |
+| [0498-diagonal-traverse](https://github.com/czhang06/leetcode-submissions/tree/master/0498-diagonal-traverse) |
 <!---LeetCode Topics End-->
