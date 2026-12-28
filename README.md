@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/czhang06/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/czhang06/leetcode-submissions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0498-diagonal-traverse](https://github.com/czhang06/leetcode-submissions/tree/master/0498-diagonal-traverse) |
+| [0560-subarray-sum-equals-k](https://github.com/czhang06/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/czhang06/leetcode-submissions/tree/master/0621-task-scheduler) |
 | [0695-max-area-of-island](https://github.com/czhang06/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/czhang06/leetcode-submissions/tree/master/0704-binary-search) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0355-design-twitter](https://github.com/czhang06/leetcode-submissions/tree/master/0355-design-twitter) |
 | [0383-ransom-note](https://github.com/czhang06/leetcode-submissions/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/czhang06/leetcode-submissions/tree/master/0424-longest-repeating-character-replacement) |
+| [0560-subarray-sum-equals-k](https://github.com/czhang06/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/czhang06/leetcode-submissions/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/czhang06/leetcode-submissions/tree/master/0621-task-scheduler) |
 | [0981-time-based-key-value-store](https://github.com/czhang06/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/czhang06/leetcode-submissions/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/czhang06/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 ## Matrix
 |  |
 | ------- |
