@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/czhang06/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/czhang06/leetcode-submissions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/czhang06/leetcode-submissions/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/czhang06/leetcode-submissions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/czhang06/leetcode-submissions/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/czhang06/leetcode-submissions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/czhang06/leetcode-submissions/tree/master/0079-word-search) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/czhang06/leetcode-submissions/tree/master/0036-valid-sudoku) |
+| [0054-spiral-matrix](https://github.com/czhang06/leetcode-submissions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/czhang06/leetcode-submissions/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/czhang06/leetcode-submissions/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/czhang06/leetcode-submissions/tree/master/0085-maximal-rectangle) |
@@ -523,5 +525,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/czhang06/leetcode-submissions/tree/master/0054-spiral-matrix) |
 | [0498-diagonal-traverse](https://github.com/czhang06/leetcode-submissions/tree/master/0498-diagonal-traverse) |
 <!---LeetCode Topics End-->
