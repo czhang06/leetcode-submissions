@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/czhang06/leetcode-submissions/tree/master/0287-find-the-duplicate-number) |
 | [0295-find-median-from-data-stream](https://github.com/czhang06/leetcode-submissions/tree/master/0295-find-median-from-data-stream) |
 | [0567-permutation-in-string](https://github.com/czhang06/leetcode-submissions/tree/master/0567-permutation-in-string) |
+| [1861-rotating-the-box](https://github.com/czhang06/leetcode-submissions/tree/master/1861-rotating-the-box) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/czhang06/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/czhang06/leetcode-submissions/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/czhang06/leetcode-submissions/tree/master/1046-last-stone-weight) |
+| [1861-rotating-the-box](https://github.com/czhang06/leetcode-submissions/tree/master/1861-rotating-the-box) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/czhang06/leetcode-submissions/tree/master/0498-diagonal-traverse) |
 | [0695-max-area-of-island](https://github.com/czhang06/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/czhang06/leetcode-submissions/tree/master/0994-rotting-oranges) |
+| [1861-rotating-the-box](https://github.com/czhang06/leetcode-submissions/tree/master/1861-rotating-the-box) |
 ## Union-Find
 |  |
 | ------- |
